@@ -115,7 +115,7 @@ const RecommendationsPage: React.FC = () => {
   const [sortOrder, setSortOrder] = useState<"newest" | "oldest">("newest");
   const observer = useRef<IntersectionObserver | null>(null);
 
-  // Exemple de données
+  // Données des films, séries, etc.
   const recommendations: Recommendation[] = [
     {
       id: 1,
@@ -1553,10 +1553,200 @@ const RecommendationsPage: React.FC = () => {
       type: "Films",
       tags: ["Action", "Comédie", "Policier"],
       image:
-"https://res.cloudinary.com/dlctcsxdg/image/upload/v1734461638/b82f48f215b3b8e31c10827afb64d479866c88444ea627ed17e5d01e8d047631._SX1080_FMjpg__1_q0w6hx.webp",
+        "https://res.cloudinary.com/dlctcsxdg/image/upload/v1734461638/b82f48f215b3b8e31c10827afb64d479866c88444ea627ed17e5d01e8d047631._SX1080_FMjpg__1_q0w6hx.webp",
       addedDate: new Date("2024-12-17"),
       link: "https://youtu.be/BXTWQxqdKo8?si=kJCG9ZqtSbYTs_br",
     },
+    {
+      id: 145,
+      title: "Ceux qui rougissent",
+      type: "Séries",
+      tags: ["Comédie dramatique"],
+      image:
+        "https://res.cloudinary.com/dlctcsxdg/image/upload/v1737485841/291fcc4f6a3a0f449a390b0554b9b2e6dcfc14b4_vicqrp.webp",
+      addedDate: new Date("2025-01-21"),
+      link: "https://youtu.be/KZKL8Arn5uI?si=oedKvghF70twbrwq",
+    },
+    {
+      id: 146,
+      title: "Une affaire de famille",
+      type: "Films",
+      tags: ["Drame"],
+      image:
+        "https://res.cloudinary.com/dlctcsxdg/image/upload/v1740521379/bacac72_1648480128872-shoplifters01-0_mjlolf.webp",
+      addedDate: new Date("2025-02-25"),
+      link: "https://youtu.be/Oy2rhcEbrAU?si=Gmh7-qAK73Py-Kfe",
+    },
+    {
+      id: 147,
+      title: "Primal",
+      type: "Séries",
+      tags: ["Animation", "Action", "Aventure"],
+      image:
+        "https://res.cloudinary.com/dlctcsxdg/image/upload/v1741127013/images_wr1amh.webp",
+      addedDate: new Date("2025-03-04"),
+      link: "https://youtu.be/co28PDKv2VY?si=yV5CIcdr6ZtJIcpz",
+    },
+    {
+      id: 148,
+      title: "Mare of Easttown",
+      type: "Séries",
+      tags: ["Policier", "Drame"],
+      image:
+        "https://res.cloudinary.com/dlctcsxdg/image/upload/v1745341332/mare-of-easttown_iaur8f.webp",
+      addedDate: new Date("2025-03-25"),
+      link: "https://youtu.be/tOjALU1bImE?si=FVAsQgfmhNKAqzWx",
+    },
+    {
+      id: 149,
+      title: "Snowpiercer",
+      type: "Films",
+      tags: ["Drame", "Science-fiction"],
+      image:
+        "https://res.cloudinary.com/dlctcsxdg/image/upload/v1745341331/snowpiercer_jgfax1.webp",
+      addedDate: new Date("2025-04-01"),
+      link: "https://youtu.be/dTYz-jXdhJs?si=6laCHz2w4RcXGyW4",
+    },
+    {
+      id: 150,
+      title: "Scavengers Reign",
+      type: "Séries",
+      tags: ["Animation", "Science-fiction", "Aventure"],
+      image:
+        "https://res.cloudinary.com/dlctcsxdg/image/upload/v1745341331/scavengers-reign_vsncdm.webp",
+      addedDate: new Date("2025-04-22"),
+      link: "https://youtu.be/NWQH8cMpWTU?si=twefom8tq_neyKP_",
+    },
+    {
+      id: 151,
+      title: "Josep",
+      type: "Films",
+      tags: ["Animation", "Biopic", "Historique"],
+      image:
+        "https://res.cloudinary.com/dlctcsxdg/image/upload/v1760376432/45d916eda45709c77dcf857284764d11c448cbac18f685bff4eda17c419dce0d_1_vzr6xw.webp",
+      addedDate: new Date("2025-10-13"),
+      link: "https://www.youtube.com/watch?v=CPqIxjK9E-o",
+    },
+    {
+      id: 152,
+      title: "Stripe Tease Intégral",
+      type: "Films",
+      tags: ["Documentaire"],
+      image:
+        "https://res.cloudinary.com/dlctcsxdg/image/upload/v1761082745/e32ab5fa44bfff7e311fd8cb287718c4_1_hqbka8.webp",
+      addedDate: new Date("2025-10-21"),
+      link: "https://youtu.be/3sAB33OL0qA?si=cHXgGUtXodjur543",
+    },
+    {
+      id: 153,
+      title: "Fullmetal Alchemist: Brotherhood",
+      type: "Animés",
+      tags: [" Action", "Animation", "Fantastique"],
+      image:
+        "https://res.cloudinary.com/dlctcsxdg/image/upload/v1761689838/AAAABS1uBvarSnPFBAMVLaR9oVPGtcFwthl3Epbg5mnh8t-42V5FmZRuhjsCTkBGd6ginfJcMLz2M3LLMydSvXTs_YK3KzAElS83_u3uasf.webp",
+      addedDate: new Date("2025-10-28"),
+      link: "https://youtu.be/kx0nBaS_q50?si=gvGKpcPJLrfyjUDG",
+    },
+    {
+      id: 154,
+      title: "High School Radical",
+      type: "Séries",
+      tags: ["Documentaire"],
+      image:
+        "https://res.cloudinary.com/dlctcsxdg/image/upload/v1763499680/174621a1cb0d882bc02422a480e2d1781c7db440_ba5co0.webp",
+      addedDate: new Date("2025-11-18"),
+      link: "https://www.youtube.com/watch?v=F4p-KHV2-Qw",
+    },
+    {
+      id: 155,
+      title: "The Pitt",
+      type: "Séries",
+      tags: ["Drame", "Médical"],
+      image: "https://res.cloudinary.com/dlctcsxdg/image/upload/v1764109330/thepitt_nueey1.webp",
+      addedDate: new Date("2025-11-25"),
+      link: "https://www.youtube.com/watch?v=zL_OklicIAY",
+    },
+    {
+      id: 156,
+      title: "Huesera",
+      type: "Films",
+      tags: ["Horreur", "Drame"],
+      image: "https://res.cloudinary.com/dlctcsxdg/image/upload/v1765320127/ef77a7d9c4d1fee65cdd9d94e503ea2db2b0ecfac8cc6217923206310187de10_i4ux0x.webp",
+      addedDate: new Date("2025-12-09"),
+      link: "https://www.youtube.com/watch?v=Yupd1vBO8FA",
+    },
+    {
+      id: 157,
+      title: "Kpop Demon Hunters",
+      type: "Films",
+      tags: ["Animation", "Action", "Musique"],
+      image: "https://res.cloudinary.com/dlctcsxdg/image/upload/v1765924913/kpop_clcgce.webp",
+      addedDate: new Date("2025-12-16"),
+      link: "https://youtu.be/AzCAwdp1uIQ?si=2yPKH1Z0V_UjL-2D",
+    },
+    {
+      id: 158,
+      title: "Julie se tait",
+      type: "Films",
+      tags: ["Drame"],
+      image: "https://res.cloudinary.com/dlctcsxdg/image/upload/v1768934983/331_JULIESETAITW0228088_BAN1_2424_NEWTV_HD_11zon_ssvc9f.webp",
+      addedDate: new Date("2026-01-20"),
+      link: "https://www.youtube.com/watch?v=6HwUMpm_t3A",
+    },
+    {
+      id: 159,
+      title: "La plage",
+      type: "Films",
+      tags: ["Thriller, Aventure"],
+      image: "https://res.cloudinary.com/dlctcsxdg/image/upload/v1769458105/0331484_wsarhs.webp",
+      addedDate: new Date("2026-01-27"),
+      link: "https://youtu.be/FAcqiIaGWII?si=0YmEY8do5TBkXCBv",
+    },
+    {
+      id: 160,
+      title: "A Knight of the Seven Kindoms",
+      type: "Séries",
+      tags: ["Drame, Fantastique"],
+      image: "https://res.cloudinary.com/dlctcsxdg/image/upload/v1779816993/a-knight-of-the-seven-kingdoms-1200x675_nkpbtv.webp",
+      addedDate: new Date("2026-04-28"),
+      link: "https://youtu.be/lYnuXW35dBc?si=QYcSfLRYYpJpwCKe",
+    },
+    {
+      id: 161,
+      title: "Le Parrain",
+      type: "Films",
+      tags: ["Drame, Policier"],
+      image: "https://res.cloudinary.com/dlctcsxdg/image/upload/v1779816993/godfather_large_i1tix2.webp",
+      addedDate: new Date("2026-05-19"),
+      link: "https://youtu.be/KCv73jPlKzY?si=Y8xbxM7qmTFJTvkJ",
+    },
+    {
+      id: 163,
+      title: "Lazarus",
+      type: "Animés",
+      tags: ["Animation, Action, Science-fiction"],
+      image: "https://res.cloudinary.com/dlctcsxdg/image/upload/v1779816993/filters_quality_95_format_webp_fqr5ei.webp",
+      addedDate: new Date("2026-05-19"),
+      link: "https://www.youtube.com/watch?v=Pj7NEmqcIiw",
+    },
+    {
+      id: 164,
+      title: "Riceboy sleeps",
+      type: "Films",
+      tags: ["Drame"],
+      image: "https://res.cloudinary.com/dlctcsxdg/image/upload/v1779817232/dca9c71a21735d50e9c0679eb82b46aab5e47813338a51da1b34ab533f94941b_1_11zon_np84ak.webp",
+      addedDate: new Date("2026-05-26"),
+      link: "https://youtu.be/UcwwHKLY8Nc?si=6SpHZaGw16ptv6Tw",
+    },
+    {
+      id: 165,
+      title: "Made in Abyss",
+      type: "Animés",
+      tags: ["Animation", "Aventure"],
+      image: "https://res.cloudinary.com/dlctcsxdg/image/upload/v1780421775/AAAABfcLU0_OBVKd1CU7zmrwYTka4RdZ2H59w05FpXiJAK1Z8WUmeJJgqoAY_kwJZVpCuo20gYmV-jojPAolvQozLMU3Yrmu7GfE_lawu2m.webp",
+      addedDate: new Date("2026-06-02"),
+      link: "https://youtu.be/kqBNQEUI8dM?si=fmLkXqLDF08O7QhW",
+    }
   ];
 
   const filteredAndSortedRecommendations = recommendations

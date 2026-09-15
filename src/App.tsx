@@ -3,9 +3,7 @@ import { Search } from "lucide-react";
 //import { BrowserRouter as Router, Route, Link, Routes } from "react-router-dom";
 import { HashRouter as Router, Route, NavLink, Routes } from "react-router-dom";
 //import { NavLink } from "react-router-dom";
-import RecommendationsPage from './RecommendationsPage'; // Nouvel import
-
-
+import RecommendationsPage from "./RecommendationsPage"; // Nouvel import
 
 const Navigation: React.FC = () => (
   <nav className="bg-gray-700 p-4">
@@ -42,7 +40,6 @@ const Navigation: React.FC = () => (
   </nav>
 );
 
-
 const CategoryGrid: React.FC<{ title: string; items: any[] }> = ({
   title,
   items,
@@ -77,7 +74,7 @@ const CategoryGrid: React.FC<{ title: string; items: any[] }> = ({
     )}
   </div>
 );
-  const HomePage: React.FC<{ searchTerm: string }> = ({ searchTerm }) => {
+const HomePage: React.FC<{ searchTerm: string }> = ({ searchTerm }) => {
   const reseaux = [
     {
       name: "Twitch",
@@ -101,6 +98,18 @@ const CategoryGrid: React.FC<{ title: string; items: any[] }> = ({
 
   const jeux = [
     {
+      name: "Le 7ème Buzzer",
+      image:
+        "https://res.cloudinary.com/dlctcsxdg/image/upload/v1758307886/pngtree-round-big-warning-buzzer-red-alarm-signal-png-image_13060358_pyvi8f.png",
+      link: "https://le7emebuzzer.netlify.app/",
+    },
+    {
+      name: "Le 7ème Robot",
+      image:
+        "https://res.cloudinary.com/dlctcsxdg/image/upload/v1763585898/robot_kn7rgm.png",
+      link: "https://le7emerobot.netlify.app/",
+    },
+    {
       name: "Skribbl.io",
       image:
         "https://res.cloudinary.com/dlctcsxdg/image/upload/v1723994237/skribbl_jm3y1d.png",
@@ -111,12 +120,6 @@ const CategoryGrid: React.FC<{ title: string; items: any[] }> = ({
       image:
         "https://res.cloudinary.com/dlctcsxdg/image/upload/w_1000,ar_1:1,c_fill,g_auto,e_art:hokusai/v1723994236/garticphone_rtlr9u.png",
       link: "https://garticphone.com/fr",
-    },
-    {
-      name: "Round Games",
-      image:
-        "https://res.cloudinary.com/dlctcsxdg/image/upload/w_1000,ar_1:1,c_fill,g_auto,e_art:hokusai/v1723994237/roundgames_ll8mq4.png",
-      link: "https://round.games/",
     },
     {
       name: "Mr. Troove",
@@ -131,12 +134,6 @@ const CategoryGrid: React.FC<{ title: string; items: any[] }> = ({
       link: "https://1jour1film.fr/",
     },
     {
-      name: "Moviedle",
-      image:
-        "https://res.cloudinary.com/dlctcsxdg/image/upload/v1724012136/moviedle_onzkp0.png",
-      link: "https://likewise.com/games/moviedle",
-    },
-    {
       name: "Pixel Movie",
       image:
         "https://res.cloudinary.com/dlctcsxdg/image/upload/v1725992309/png-clipart-computer-icons-clapperboard-domain-name-internet-reel-angle-text-thumbnail_jmuqxp.png",
@@ -148,6 +145,13 @@ const CategoryGrid: React.FC<{ title: string; items: any[] }> = ({
         "https://res.cloudinary.com/dlctcsxdg/image/upload/v1732646877/rythmo.webp",
       link: "https://www.youtube.com/@RomandubCH",
     },
+    ,
+    {
+      name: "Binge Watcher",
+      image:
+        "https://res.cloudinary.com/dlctcsxdg/image/upload/v1780422032/binge_xbqkhi.jpg",
+      link: "https://bingewatcher.org/fr/",
+    }
   ];
 
   const outils = [
@@ -171,94 +175,125 @@ const CategoryGrid: React.FC<{ title: string; items: any[] }> = ({
     },
   ];
 
+  const letterboxd = [
+    {
+      name: "Lilian",
+      image:
+        "https://res.cloudinary.com/dlctcsxdg/image/upload/v1759870005/lettre-l_jfntyq.png",
+      link: "https://letterboxd.com/le7emestream/",
+    },
+    {
+      name: "Gaétan",
+      image:
+        "https://res.cloudinary.com/dlctcsxdg/image/upload/v1759870002/lettre-g_o67kox.png",
+      link: "https://letterboxd.com/goutegoute/",
+    },
+    {
+      name: "Jacou",
+      image:
+        "https://res.cloudinary.com/dlctcsxdg/image/upload/v1759870000/lettre-j_arak3d.png",
+      link: "https://letterboxd.com/larrylerappeur/",
+    },
+    {
+      name: "Zuko",
+      image:
+        "https://res.cloudinary.com/dlctcsxdg/image/upload/v1759870137/lettre-z_zlspxh.png",
+      link: "https://letterboxd.com/ayoubllk/",
+    },
+  ];
+
   const filterItems = (items: any[]) => {
     return items.filter((item) =>
       item.name.toLowerCase().includes(searchTerm.toLowerCase()),
     );
   };
 
-return (
-  <main className="container mx-auto p-4">
-    <CategoryGrid title="Réseaux" items={filterItems(reseaux)} />
-    <CategoryGrid title="Jeux" items={filterItems(jeux)} />
-    <CategoryGrid title="Outils" items={filterItems(outils)} />
-  </main>
-);
+  return (
+    <main className="container mx-auto p-4">
+      <CategoryGrid title="Réseaux" items={filterItems(reseaux)} />
+      <CategoryGrid title="Jeux" items={filterItems(jeux)} />
+      <CategoryGrid title="Outils" items={filterItems(outils)} />
+      <CategoryGrid title="Nos Letterboxd" items={filterItems(letterboxd)} />
+    </main>
+  );
 };
 
 const App: React.FC = () => {
-const [searchTerm, setSearchTerm] = useState("");
+  const [searchTerm, setSearchTerm] = useState("");
 
-return (
-  <Router>
-    <div className="bg-gray-900 text-gray-100 min-h-screen">
-      <header className="bg-gray-800 shadow-md">
-        <div className="container mx-auto px-4 py-3 flex items-center">
-          <img
-            src="https://res.cloudinary.com/dlctcsxdg/image/upload/v1723994809/Design_sans_titre_5_wpdiwv.png"
-            alt="Le 7ème Stream Logo"
-            className="h-10"
-          />
-          <nav className="flex-grow">
-            <ul className="flex justify-center space-x-8">
-              <li>
-                <NavLink
-                  to="/"
-                  className={({ isActive }) =>
-                    `px-4 py-2 rounded-full transition-all duration-300 text-sm uppercase tracking-wide ${
-                      isActive
-                        ? "bg-white text-gray-800 font-bold shadow-lg"
-                        : "text-gray-300 hover:bg-gray-700 hover:text-white"
-                    }`
-                  }
-                >
-                  Accueil
-                </NavLink>
-              </li>
-              <li>
-                <NavLink
-                  to="/recommandations"
-                  className={({ isActive }) =>
-                    `px-4 py-2 rounded-full transition-all duration-300 text-sm uppercase tracking-wide ${
-                      isActive
-                        ? "bg-white text-gray-800 font-bold shadow-lg"
-                        : "text-gray-300 hover:bg-gray-700 hover:text-white"
-                    }`
-                  }
-                >
-                  Recommandations
-                </NavLink>
-              </li>
-            </ul>
-          </nav>
-        </div>
-      </header>
+  return (
+    <Router>
+      <div className="bg-gray-900 text-gray-100 min-h-screen">
+        <header className="bg-gray-800 shadow-md">
+          <div className="container mx-auto px-4 py-3 flex items-center">
+            <img
+              src="https://res.cloudinary.com/dlctcsxdg/image/upload/v1723994809/Design_sans_titre_5_wpdiwv.png"
+              alt="Le 7ème Stream Logo"
+              className="h-10"
+            />
+            <nav className="flex-grow">
+              <ul className="flex justify-center space-x-8">
+                <li>
+                  <NavLink
+                    to="/"
+                    className={({ isActive }) =>
+                      `px-4 py-2 rounded-full transition-all duration-300 text-sm uppercase tracking-wide ${
+                        isActive
+                          ? "bg-white text-gray-800 font-bold shadow-lg"
+                          : "text-gray-300 hover:bg-gray-700 hover:text-white"
+                      }`
+                    }
+                  >
+                    Accueil
+                  </NavLink>
+                </li>
+                <li>
+                  <NavLink
+                    to="/recommandations"
+                    className={({ isActive }) =>
+                      `px-4 py-2 rounded-full transition-all duration-300 text-sm uppercase tracking-wide ${
+                        isActive
+                          ? "bg-white text-gray-800 font-bold shadow-lg"
+                          : "text-gray-300 hover:bg-gray-700 hover:text-white"
+                      }`
+                    }
+                  >
+                    Recommandations
+                  </NavLink>
+                </li>
+              </ul>
+            </nav>
+          </div>
+        </header>
 
-      <Routes>
-        <Route path="/" element={
-          <>
-            <div className="container mx-auto px-4 py-4">
-              <div className="flex justify-end">
-                <div className="relative w-64">
-                  <input
-                    type="text"
-                    placeholder="Rechercher..."
-                    className="w-full pl-10 pr-4 py-2 rounded-full bg-gray-700 text-white placeholder-gray-300 focus:outline-none focus:ring-2 focus:ring-white transition-all duration-300"
-                    value={searchTerm}
-                    onChange={(e) => setSearchTerm(e.target.value)}
-                  />
-                  <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400" />
+        <Routes>
+          <Route
+            path="/"
+            element={
+              <>
+                <div className="container mx-auto px-4 py-4">
+                  <div className="flex justify-end">
+                    <div className="relative w-64">
+                      <input
+                        type="text"
+                        placeholder="Rechercher..."
+                        className="w-full pl-10 pr-4 py-2 rounded-full bg-gray-700 text-white placeholder-gray-300 focus:outline-none focus:ring-2 focus:ring-white transition-all duration-300"
+                        value={searchTerm}
+                        onChange={(e) => setSearchTerm(e.target.value)}
+                      />
+                      <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400" />
+                    </div>
+                  </div>
                 </div>
-              </div>
-            </div>
-            <HomePage searchTerm={searchTerm} />
-          </>
-        } />
-        <Route path="/recommandations" element={<RecommendationsPage />} />
-      </Routes>
-    </div>
-  </Router>
-);
+                <HomePage searchTerm={searchTerm} />
+              </>
+            }
+          />
+          <Route path="/recommandations" element={<RecommendationsPage />} />
+        </Routes>
+      </div>
+    </Router>
+  );
 };
 
 export default App;
