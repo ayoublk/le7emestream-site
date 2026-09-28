@@ -1662,7 +1662,8 @@ const RecommendationsPage: React.FC = () => {
       title: "The Pitt",
       type: "Séries",
       tags: ["Drame", "Médical"],
-      image: "https://res.cloudinary.com/dlctcsxdg/image/upload/v1764109330/thepitt_nueey1.webp",
+      image:
+        "https://res.cloudinary.com/dlctcsxdg/image/upload/v1764109330/thepitt_nueey1.webp",
       addedDate: new Date("2025-11-25"),
       link: "https://www.youtube.com/watch?v=zL_OklicIAY",
     },
@@ -1671,7 +1672,8 @@ const RecommendationsPage: React.FC = () => {
       title: "Huesera",
       type: "Films",
       tags: ["Horreur", "Drame"],
-      image: "https://res.cloudinary.com/dlctcsxdg/image/upload/v1765320127/ef77a7d9c4d1fee65cdd9d94e503ea2db2b0ecfac8cc6217923206310187de10_i4ux0x.webp",
+      image:
+        "https://res.cloudinary.com/dlctcsxdg/image/upload/v1765320127/ef77a7d9c4d1fee65cdd9d94e503ea2db2b0ecfac8cc6217923206310187de10_i4ux0x.webp",
       addedDate: new Date("2025-12-09"),
       link: "https://www.youtube.com/watch?v=Yupd1vBO8FA",
     },
@@ -1680,7 +1682,8 @@ const RecommendationsPage: React.FC = () => {
       title: "Kpop Demon Hunters",
       type: "Films",
       tags: ["Animation", "Action", "Musique"],
-      image: "https://res.cloudinary.com/dlctcsxdg/image/upload/v1765924913/kpop_clcgce.webp",
+      image:
+        "https://res.cloudinary.com/dlctcsxdg/image/upload/v1765924913/kpop_clcgce.webp",
       addedDate: new Date("2025-12-16"),
       link: "https://youtu.be/AzCAwdp1uIQ?si=2yPKH1Z0V_UjL-2D",
     },
@@ -1689,7 +1692,8 @@ const RecommendationsPage: React.FC = () => {
       title: "Julie se tait",
       type: "Films",
       tags: ["Drame"],
-      image: "https://res.cloudinary.com/dlctcsxdg/image/upload/v1768934983/331_JULIESETAITW0228088_BAN1_2424_NEWTV_HD_11zon_ssvc9f.webp",
+      image:
+        "https://res.cloudinary.com/dlctcsxdg/image/upload/v1768934983/331_JULIESETAITW0228088_BAN1_2424_NEWTV_HD_11zon_ssvc9f.webp",
       addedDate: new Date("2026-01-20"),
       link: "https://www.youtube.com/watch?v=6HwUMpm_t3A",
     },
@@ -1698,7 +1702,8 @@ const RecommendationsPage: React.FC = () => {
       title: "La plage",
       type: "Films",
       tags: ["Thriller, Aventure"],
-      image: "https://res.cloudinary.com/dlctcsxdg/image/upload/v1769458105/0331484_wsarhs.webp",
+      image:
+        "https://res.cloudinary.com/dlctcsxdg/image/upload/v1769458105/0331484_wsarhs.webp",
       addedDate: new Date("2026-01-27"),
       link: "https://youtu.be/FAcqiIaGWII?si=0YmEY8do5TBkXCBv",
     },
@@ -1707,7 +1712,8 @@ const RecommendationsPage: React.FC = () => {
       title: "A Knight of the Seven Kindoms",
       type: "Séries",
       tags: ["Drame, Fantastique"],
-      image: "https://res.cloudinary.com/dlctcsxdg/image/upload/v1779816993/a-knight-of-the-seven-kingdoms-1200x675_nkpbtv.webp",
+      image:
+        "https://res.cloudinary.com/dlctcsxdg/image/upload/v1779816993/a-knight-of-the-seven-kingdoms-1200x675_nkpbtv.webp",
       addedDate: new Date("2026-04-28"),
       link: "https://youtu.be/lYnuXW35dBc?si=QYcSfLRYYpJpwCKe",
     },
@@ -1716,7 +1722,8 @@ const RecommendationsPage: React.FC = () => {
       title: "Le Parrain",
       type: "Films",
       tags: ["Drame, Policier"],
-      image: "https://res.cloudinary.com/dlctcsxdg/image/upload/v1779816993/godfather_large_i1tix2.webp",
+      image:
+        "https://res.cloudinary.com/dlctcsxdg/image/upload/v1779816993/godfather_large_i1tix2.webp",
       addedDate: new Date("2026-05-19"),
       link: "https://youtu.be/KCv73jPlKzY?si=Y8xbxM7qmTFJTvkJ",
     },
@@ -1725,7 +1732,8 @@ const RecommendationsPage: React.FC = () => {
       title: "Lazarus",
       type: "Animés",
       tags: ["Animation, Action, Science-fiction"],
-      image: "https://res.cloudinary.com/dlctcsxdg/image/upload/v1779816993/filters_quality_95_format_webp_fqr5ei.webp",
+      image:
+        "https://res.cloudinary.com/dlctcsxdg/image/upload/v1779816993/filters_quality_95_format_webp_fqr5ei.webp",
       addedDate: new Date("2026-05-19"),
       link: "https://www.youtube.com/watch?v=Pj7NEmqcIiw",
     },
@@ -1734,7 +1742,8 @@ const RecommendationsPage: React.FC = () => {
       title: "Riceboy sleeps",
       type: "Films",
       tags: ["Drame"],
-      image: "https://res.cloudinary.com/dlctcsxdg/image/upload/v1779817232/dca9c71a21735d50e9c0679eb82b46aab5e47813338a51da1b34ab533f94941b_1_11zon_np84ak.webp",
+      image:
+        "https://res.cloudinary.com/dlctcsxdg/image/upload/v1779817232/dca9c71a21735d50e9c0679eb82b46aab5e47813338a51da1b34ab533f94941b_1_11zon_np84ak.webp",
       addedDate: new Date("2026-05-26"),
       link: "https://youtu.be/UcwwHKLY8Nc?si=6SpHZaGw16ptv6Tw",
     },
@@ -1743,10 +1752,21 @@ const RecommendationsPage: React.FC = () => {
       title: "Made in Abyss",
       type: "Animés",
       tags: ["Animation", "Aventure"],
-      image: "https://res.cloudinary.com/dlctcsxdg/image/upload/v1780421775/AAAABfcLU0_OBVKd1CU7zmrwYTka4RdZ2H59w05FpXiJAK1Z8WUmeJJgqoAY_kwJZVpCuo20gYmV-jojPAolvQozLMU3Yrmu7GfE_lawu2m.webp",
+      image:
+        "https://res.cloudinary.com/dlctcsxdg/image/upload/v1780421775/AAAABfcLU0_OBVKd1CU7zmrwYTka4RdZ2H59w05FpXiJAK1Z8WUmeJJgqoAY_kwJZVpCuo20gYmV-jojPAolvQozLMU3Yrmu7GfE_lawu2m.webp",
       addedDate: new Date("2026-06-02"),
       link: "https://youtu.be/kqBNQEUI8dM?si=fmLkXqLDF08O7QhW",
-    }
+    },
+    {
+      id: 166,
+      title: "Chewing-gum",
+      type: "Séries",
+      tags: ["Comédie"],
+      image:
+        "https://res.cloudinary.com/dlctcsxdg/image/upload/v1790615949/551e2c391b00112b49a9f82118124319d9c0b380369baf1a3aad1a20c999defd_uq9nvh.webp",
+      addedDate: new Date("2026-09-22"),
+      link: "https://youtu.be/K2vRJTZh5bs?si=SuvZISpCfuoTMjdX",
+    },
   ];
 
   const filteredAndSortedRecommendations = recommendations

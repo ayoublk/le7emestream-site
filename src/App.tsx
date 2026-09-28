@@ -145,12 +145,23 @@ const HomePage: React.FC<{ searchTerm: string }> = ({ searchTerm }) => {
         "https://res.cloudinary.com/dlctcsxdg/image/upload/v1732646877/rythmo.webp",
       link: "https://www.youtube.com/@RomandubCH",
     },
-    ,
     {
       name: "Binge Watcher",
       image:
         "https://res.cloudinary.com/dlctcsxdg/image/upload/v1780422032/binge_xbqkhi.jpg",
       link: "https://bingewatcher.org/fr/",
+    },
+    {
+      name: "Movie Guessr",
+      image:
+        "https://res.cloudinary.com/dlctcsxdg/image/upload/v1790616367/Capture_d_%C3%A9cran_2026-09-28_192545_yxoi6e.png",
+      link: "https://movieguessr.fr/",
+    },
+    {
+      name: "Moviespot",
+      image:
+        "https://res.cloudinary.com/dlctcsxdg/image/upload/v1790616222/images_qzuqv3.png",
+      link: "https://allspot.net/moviespot",
     }
   ];
 
