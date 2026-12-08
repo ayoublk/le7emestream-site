@@ -89,12 +89,19 @@ const HomePage: React.FC<{ searchTerm: string }> = ({ searchTerm }) => {
       link: "https://www.instagram.com/le7emestream/",
     },
     {
+      name: "TikTok",
+      image:
+        "https://res.cloudinary.com/dlctcsxdg/image/upload/v1793051975/canva-ic%C3%B4ne-tik-tok-MAGzNtv5p7o_hjw2cg.webp",
+      link: "https://www.tiktok.com/@le7emestream",
+    },
+    {
       name: "YouTube",
       image:
         "https://res.cloudinary.com/dlctcsxdg/image/upload/w_1000,ar_1:1,c_fill,g_auto,e_art:hokusai/v1723994237/youtube_ydfurt.jpg",
       link: "https://www.youtube.com/@le7emestream",
     },
   ];
+
 
   const jeux = [
     {
@@ -183,6 +190,12 @@ const HomePage: React.FC<{ searchTerm: string }> = ({ searchTerm }) => {
       image:
         "https://res.cloudinary.com/dlctcsxdg/image/upload/v1723994236/boxoffice_qnhctz.png",
       link: "http://cine-directors.net/boxoff.html",
+    },
+    {
+      name: "La 7ème Roulette",
+      image:
+        "https://res.cloudinary.com/dlctcsxdg/image/upload/v1793047963/419465_tncpgu.png",
+      link: "https://ayoublk.github.io/la7emeroulette/",
     },
   ];
 

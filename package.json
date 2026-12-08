@@ -1,11 +1,12 @@
 {
   "name": "react-typescript",
   "version": "1.0.0",
+  "homepage": "https://ayoublk.github.io/le7emestream-site/",
   "type": "module",
   "description": "React TypeScript on Replit, using Vite bundler",
   "scripts": {
     "start": "react-scripts start",
-    "build": "react-scripts build && cp -r build dist",
+    "build": "react-scripts build",
     "test": "react-scripts test --env=jsdom",
     "eject": "react-scripts eject",
     "dev": "react-scripts start"

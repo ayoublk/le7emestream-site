@@ -1,13 +1,24 @@
-## Running React on Replit
+# Le 7ème Stream
 
-[React](https://reactjs.org/) is a popular JavaScript library for building user interfaces.
+Site React du 7ème Stream : réseaux, jeux, outils et recommandations.
 
-[Vite](https://vitejs.dev/) is a blazing fast frontend build tool that includes features like Hot Module Reloading (HMR), optimized builds, and TypeScript support out of the box.
+Site public : https://ayoublk.github.io/le7emestream-site/
 
-Using the two in conjunction is one of the fastest ways to build a web app.
+## Développement
 
-### Getting Started
-- Hit run
-- Edit [App.tsx](#src/App.tsx) and watch it live update!
+```sh
+npm ci
+npm start
+```
 
-By default, Replit runs the `dev` script, but you can configure it by changing the `run` field in the [configuration file](#.replit). Here are the vite docs for [serving production websites](https://vitejs.dev/guide/build.html)
+## Publication
+
+Chaque push sur `main` compile et déploie automatiquement le site sur GitHub Pages via `.github/workflows/pages.yml`.
+
+```sh
+npm run build
+```
+
+Le résultat est généré dans `build/`. Les routes utilisent `HashRouter`, compatible avec GitHub Pages, y compris les liens directs vers `/#/recommandations`.
+
+Les fichiers `.env`, les dépendances locales et les sorties de compilation sont exclus du dépôt. Les images restent hébergées sur Cloudinary.

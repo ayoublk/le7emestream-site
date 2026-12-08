@@ -1767,6 +1767,16 @@ const RecommendationsPage: React.FC = () => {
       addedDate: new Date("2026-09-22"),
       link: "https://youtu.be/K2vRJTZh5bs?si=SuvZISpCfuoTMjdX",
     },
+    {
+      id: 167,
+      title: "Fleabag",
+      type: "Séries",
+      tags: ["Comédie", "Drame"],
+      image:
+        "https://res.cloudinary.com/dlctcsxdg/image/upload/v1795546667/fleabag_jpdh0t.webp",
+      addedDate: new Date("2026-11-24"),
+      link: "https://youtu.be/Nd3Qlo0qspU?si=L4OpjiOn6N7UpreC",
+    },
   ];
 
   const filteredAndSortedRecommendations = recommendations
